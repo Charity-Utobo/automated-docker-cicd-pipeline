@@ -38,8 +38,7 @@ CI/CD Workflow
 8. The deployed application is accessed and validated.
 
 Architecture Diagram
-
-"CI/CD Architecture" (screenshots/architecture-diagram.png)
+![CI/CD Architecture](screenshots/automated-docker-cicd-architecture.png)
 
 3. Technologies and Engineering Decisions
 
@@ -68,17 +67,19 @@ Implementation:
 - Created a Dockerfile.
 - Built the Docker image.
 - Ran the container locally.
+![Flask Application Running Locally](screenshots/flask-app-localhost-running.png)
+
 - Tested application accessibility through the browser.
+![Flask Application Browser Test](screenshots/flask-app-browser-test.png)
 
 Automated tests were implemented using Pytest to validate the home route and health endpoint.
 
 Validation evidence:
 
-"Pytest Results" (screenshots/pytest-results.png)
 
 Automated application tests completed successfully.
 
-"Docker Build" (screenshots/docker-build.png)
+![Docker Build](screenshots/docker-image-build-success.png)
 
 Successful Docker image build.
 
@@ -103,8 +104,8 @@ Workflow stages:
 The configured workflow completed successfully after resolving an initial Docker Hub authentication issue.
 
 GitHub Actions evidence:
-
-"GitHub Actions Workflow" (screenshots/github-actions-success.png)
+![Initial GitHub Project Upload](screenshots/github-initial-project-upload.Png)
+![GitHub Actions](screenshots/github-actions-ci-success.png)
 
 Successful GitHub Actions workflow execution.
 
@@ -117,7 +118,7 @@ Docker Hub was used to publish the successfully built application image.
 
 "View Docker Hub Repository" (https://hub.docker.com/r/utobocharity/flask-cicd-app)
 
-"Docker Hub Repository" (screenshots/dockerhub-image.png)
+![Docker Hub](screenshots/dockerhub-image-pushed.png)
 
 Published application container image.
 
@@ -157,12 +158,13 @@ Deployment evidence:
 "Amazon ECR" (screenshots/aws-ecr-repository.png)
 
 Application image stored in Amazon ECR.
+![ECS Task Definition Created](screenshots/ecs-task-definition-created.png)
 
 "ECS Fargate Deployment" (screenshots/ecs-service-running.png)
 
 ECS Fargate deployment evidence.
 
-"Application Endpoint" (screenshots/application-deployed.png)
+![Application Deployed](screenshots/aws-ecs-flask-app-live.png)
 
 Application successfully accessed through its deployment endpoint.
 
